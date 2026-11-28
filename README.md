@@ -166,6 +166,7 @@ Three capstone projects from my training with KF Property Network Pte Ltd (KFPN)
 | III | [california-house-price-prediction](https://github.com/Rishabh-bgp/california-house-price-prediction) | California: 20,640 block groups, 1990 census | [▶ open](https://rishabh-bgp.github.io/california-house-price-prediction/) | R² 0.840, RMSE 0.461, MAE 0.291 ($100k) |
 
 ## 📚 Citation
+
 ```bibtex
 @article{pace1997sparse,
   title   = {Sparse spatial autoregressions},
@@ -181,6 +182,8 @@ The code is under the [MIT licence](LICENSE), © 2026 Rishabh Aryan. The dataset
 
 **Keywords:** California house price prediction, California housing dataset, machine learning, regression, gradient boosting,
 scikit-learn, FastAPI, Docker, Leaflet, real estate data science, IIT Ropar, NIELIT Ropar.
+
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
 
 ## 🔗 Other repositories by Rishabh Aryan
 
